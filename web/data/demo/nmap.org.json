@@ -1,6 +1,6 @@
 {
   "domain": "nmap.org",
-  "generated_at": "2026-12-11T17:35:26Z",
+  "generated_at": "2026-12-12T16:27:44Z",
   "wayback": {
     "count": 50,
     "entries": [
@@ -61,13 +61,7 @@
     "items": []
   },
   "crtsh": {
-    "count": 5,
-    "names": [
-      "issues.nmap.org\nnmap.org\nsvn.nmap.org\nwww.nmap.org",
-      "nmap.org",
-      "nmap.org\nwww.nmap.org",
-      "svn.nmap.org",
-      "svn.nmap.org\nwww.svn.nmap.org"
-    ]
+    "count": 0,
+    "names": []
   }
 }
