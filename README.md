@@ -119,6 +119,10 @@ The [Dork Board](https://fmfalgun.github.io/dork-runner/dork-board.html) is a co
 
 ---
 
+## Alternatives to crt.sh
+
+dork-runner also asked crt.sh as one of its sources, and that service was unreliable on 2026-12-23. [docs/CRT-SH-ALTERNATIVES.md](docs/CRT-SH-ALTERNATIVES.md) lists the tested free sources (Cert Spotter, AnubisDB, HackerTarget and others) with live results, limits and the fallback plan.
+
 ## License
 
 MIT
